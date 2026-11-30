@@ -314,6 +314,125 @@
   ]
  },
  {
+  "title": "Traducir un correo a otro idioma",
+  "cat": "correos",
+  "summary": "Cuando escribes a un restaurante o una agencia de fuera de España, Restagrup te sugiere el idioma y traduce el correo con IA. Tú lo revisas antes de enviarlo, y en el chatter queda lo enviado y el original en español.",
+  "when": "Vas a escribir (o a aprobar un correo automático) a un restaurante o agencia que no habla español.",
+  "before": [
+   "La ficha del restaurante o de la agencia tiene el **país** relleno: de ahí sale el idioma sugerido.",
+   "Los correos automáticos ya salen traducidos solos; revísalos en **Pendientes de aprobar**."
+  ],
+  "tags": [
+   "traducir",
+   "traduccion",
+   "idioma",
+   "ingles",
+   "portugues",
+   "frances",
+   "italiano",
+   "aleman",
+   "turco",
+   "danes",
+   "extranjero",
+   "internacional",
+   "correo"
+  ],
+  "result": "El correo sale en el idioma del destinatario, revisado por ti, y el equipo conserva el original en español.",
+  "next": [
+   "pendientes-aprobar",
+   "plantillas",
+   "pedir-presupuesto"
+  ],
+  "id": "traducir-correo",
+  "steps": [
+   {
+    "text": "Abre **Pedir presupuesto** (o cualquier envío que pase por **Revisar y enviar**). Si el destinatario es de fuera de España, arriba sale un aviso azul con el idioma sugerido (1). Pulsa **Traducir** para aceptarlo.",
+    "tip": "La sugerencia sale del país de la ficha: **portugués, francés, italiano o turco** para Portugal, Francia, Italia y Turquía; **inglés** para el resto de países de fuera (Alemania, Dinamarca, Reino Unido…). Sin país, o con España y países de habla hispana, no hay sugerencia. Si prefieres otro idioma, elígelo tú en **Traducir a**.",
+    "warn": null,
+    "stop": null,
+    "detail": null,
+    "labels": [],
+    "img": "img/traducir-correo/01.webp",
+    "w": 640,
+    "h": 444,
+    "marks": [
+     {
+      "x": 87.6,
+      "y": 20.3,
+      "w": 9.2,
+      "h": 4.8
+     }
+    ],
+    "doc": false
+   },
+   {
+    "text": "El asunto y el mensaje se traducen y quedan en la ventana. **Léelos y corrígelos antes de enviar**: el aviso amarillo (1) te lo recuerda. Si no te convence, **Volver al original** (2) recupera el español; también puedes elegir otro idioma y volver a traducir.",
+    "tip": null,
+    "warn": "La traducción la hace una IA: revisa sobre todo cifras, fechas, importes y nombres. Si la IA no responde, el texto no cambia y Odoo te avisa: escríbelo a mano o inténtalo de nuevo.",
+    "stop": null,
+    "detail": null,
+    "labels": [],
+    "img": "img/traducir-correo/02.webp",
+    "w": 640,
+    "h": 444,
+    "marks": [
+     {
+      "x": 1.5,
+      "y": 20.3,
+      "w": 97,
+      "h": 4.9
+     },
+     {
+      "x": 42.8,
+      "y": 42.3,
+      "w": 12,
+      "h": 4.2
+     }
+    ],
+    "doc": false
+   },
+   {
+    "text": "Al pulsar **Enviar** sale exactamente lo que hay en pantalla. En el **chatter** queda el correo enviado y, justo debajo, el bloque **Versión original en español** (1), para que cualquiera del equipo entienda lo que se mandó.",
+    "tip": "La nota con el original es interna: nunca se envía al restaurante ni a la agencia.",
+    "warn": null,
+    "stop": null,
+    "detail": null,
+    "labels": [],
+    "img": "img/traducir-correo/04.webp",
+    "w": 635,
+    "h": 645,
+    "marks": [],
+    "doc": false
+   },
+   {
+    "text": "Los **correos automáticos** (recordatorios, reclamaciones de factura, datos que faltan, pagos…) a un destinatario de otro idioma llegan a **Pendientes de aprobar** ya traducidos. Arriba ves el aviso amarillo (1) y, debajo del mensaje, el **original en español** (2). Revisa, corrige si hace falta y pulsa **Aprobar y enviar**.",
+    "tip": null,
+    "warn": "Un correo traducido **nunca sale solo**, ni aunque la plantilla esté en envío automático: siempre espera tu aprobación. Si la IA no pudo traducirlo, el correo está en español y lo dice en el chatter: tradúcelo o escríbelo a mano antes de aprobar.",
+    "stop": null,
+    "detail": null,
+    "labels": [],
+    "img": "img/traducir-correo/03.webp",
+    "w": 895,
+    "h": 635,
+    "marks": [
+     {
+      "x": 1.2,
+      "y": 23.5,
+      "w": 97,
+      "h": 4.4
+     },
+     {
+      "x": 1.2,
+      "y": 64,
+      "w": 97,
+      "h": 34
+     }
+    ],
+    "doc": false
+   }
+  ]
+ },
+ {
   "title": "Crear una agencia",
   "cat": "peticiones",
   "summary": "Dar de alta una agencia nueva con sus datos de facturación, su origen y sus contactos.",
