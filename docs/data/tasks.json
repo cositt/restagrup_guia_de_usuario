@@ -43,57 +43,57 @@
     "doc": false
    },
    {
-    "text": "Arriba está todo el menú de Restagrup. Los grupos siguen el camino de un grupo: **Peticiones → Presupuestos → Expedientes → Terminados** (1). Después los **Pagos** a la agencia y a los restaurantes (2). Lo de configuración está en **+** (3).",
-    "tip": "**Restaurantes**, **Menús** y **Buscar restaurantes** son para encontrar sitio y preparar menús; **Pendientes de aprobar** y **Correos por revisar** son los correos que esperan a una persona.",
+    "text": "Arriba está el menú de Restagrup, agrupado en desplegables. **Gestión** sigue el camino de un grupo: **Peticiones → Presupuestos → Expedientes → Terminados** (1). Después vienen **Contactos**, **Pagos** y **Correos**, y **Estadísticas** (2). Lo de configuración está en **Configuración** (3).",
+    "tip": "**Contactos** reúne agencias, restaurantes, menús y **Buscar restaurantes**; **Pagos**, los pagos de agencias y a restaurantes; **Correos**, **Pendientes de aprobar**, **Correos por revisar** y **Avisos enviados**, los que esperan a una persona o ya salieron.",
     "warn": null,
     "stop": null,
     "detail": null,
     "labels": [
-     "Trabajo diario",
-     "Pagos",
-     "Más opciones"
+     "Gestión",
+     "Estadísticas",
+     "Configuración"
     ],
     "img": "img/menu/02.webp",
     "w": 1568,
-    "h": 86,
+    "h": 49,
     "marks": [
      {
-      "x": 6.95,
-      "y": 7.62,
-      "w": 20.72,
-      "h": 28.57
+      "x": 7.2,
+      "y": 6.25,
+      "w": 3.3,
+      "h": 68.75
      },
      {
-      "x": 31.42,
-      "y": 7.62,
-      "w": 15.44,
-      "h": 28.57
+      "x": 22.6,
+      "y": 6.25,
+      "w": 5.2,
+      "h": 68.75
      },
      {
-      "x": 79.93,
-      "y": 9.52,
-      "w": 1.7,
-      "h": 24.76
+      "x": 27.7,
+      "y": 6.25,
+      "w": 5.6,
+      "h": 68.75
      }
     ],
     "doc": false
    },
    {
-    "text": "Pulsa **+** para ver el resto: **Presupuestos sin respuesta**, los **avisos**, la **Actividad IA** y la configuración (**Plantillas de correo**, **Baremos de precio estimado**, **Cortafuegos**…).",
+    "text": "Pulsa **Configuración** para ver el resto: las plantillas de correo y de aviso, los **Baremos de precio estimado**, los **Cortafuegos**, los **Avisos** y la **Actividad IA**.",
     "tip": "La configuración solo la ve quien tiene permiso de administración de Restagrup.",
     "warn": null,
     "stop": null,
     "detail": null,
     "labels": [],
     "img": "img/menu/03.webp",
-    "w": 706,
-    "h": 356,
+    "w": 721,
+    "h": 304,
     "marks": [
      {
-      "x": 55.87,
-      "y": 9.17,
-      "w": 26.18,
-      "h": 79.74
+      "x": 59.78,
+      "y": 10.75,
+      "w": 25.65,
+      "h": 86.0
      }
     ],
     "doc": false
@@ -172,27 +172,27 @@
     "doc": false
    },
    {
-    "text": "Para elegir **quién recibe qué aviso**, abre el menú **+** de arriba (1) y, en **Actividad IA**, entra en **Avisos** (2).",
+    "text": "Para elegir **quién recibe qué aviso**, abre el menú **Configuración** de arriba (1) y entra en **Avisos** (2).",
     "tip": null,
     "warn": null,
     "stop": null,
     "detail": null,
     "labels": [],
     "img": "img/avisos/03.webp",
-    "w": 706,
-    "h": 392,
+    "w": 721,
+    "h": 304,
     "marks": [
      {
-      "x": 56.0,
-      "y": 1.82,
-      "w": 4.0,
-      "h": 7.64
+      "x": 60.2,
+      "y": 1.0,
+      "w": 12.2,
+      "h": 11.0
      },
      {
-      "x": 57.33,
-      "y": 78.91,
-      "w": 24.44,
-      "h": 6.55
+      "x": 61.7,
+      "y": 63.8,
+      "w": 10.9,
+      "h": 8.0
      }
     ],
     "doc": false
@@ -254,7 +254,7 @@
   "id": "plantillas",
   "steps": [
    {
-    "text": "Ve a **+ → Plantillas de correo**. Hay una por cada correo automático: a quién va (**Para**), su **Asunto** y si se envía solo (1).",
+    "text": "Ve a **Configuración → Plantillas de correo**. Hay una por cada correo automático: a quién va (**Para**), su **Asunto** y si se envía solo (1).",
     "tip": "Apagado = el correo espera en **Pendientes de aprobar** hasta que alguien lo manda. Es lo recomendable al principio.",
     "warn": null,
     "stop": null,
@@ -307,6 +307,125 @@
       "y": 24.91,
       "w": 46.41,
       "h": 9.24
+     }
+    ],
+    "doc": false
+   }
+  ]
+ },
+ {
+  "title": "Traducir un correo a otro idioma",
+  "cat": "correos",
+  "summary": "Cuando escribes a un restaurante o una agencia de fuera de España, Restagrup te sugiere el idioma y traduce el correo con IA. Tú lo revisas antes de enviarlo, y en el chatter queda lo enviado y el original en español.",
+  "when": "Vas a escribir (o a aprobar un correo automático) a un restaurante o agencia que no habla español.",
+  "before": [
+   "La ficha del restaurante o de la agencia tiene el **país** relleno: de ahí sale el idioma sugerido.",
+   "Los correos automáticos ya salen traducidos solos; revísalos en **Pendientes de aprobar**."
+  ],
+  "tags": [
+   "traducir",
+   "traduccion",
+   "idioma",
+   "ingles",
+   "portugues",
+   "frances",
+   "italiano",
+   "aleman",
+   "turco",
+   "danes",
+   "extranjero",
+   "internacional",
+   "correo"
+  ],
+  "result": "El correo sale en el idioma del destinatario, revisado por ti, y el equipo conserva el original en español.",
+  "next": [
+   "pendientes-aprobar",
+   "plantillas",
+   "pedir-presupuesto"
+  ],
+  "id": "traducir-correo",
+  "steps": [
+   {
+    "text": "Abre **Pedir presupuesto** (o cualquier envío que pase por **Revisar y enviar**). Si el destinatario es de fuera de España, arriba sale un aviso azul con el idioma sugerido (1). Pulsa **Traducir** para aceptarlo.",
+    "tip": "La sugerencia sale del país de la ficha: **portugués, francés, italiano o turco** para Portugal, Francia, Italia y Turquía; **inglés** para el resto de países de fuera (Alemania, Dinamarca, Reino Unido…). Sin país, o con España y países de habla hispana, no hay sugerencia. Si prefieres otro idioma, elígelo tú en **Traducir a**.",
+    "warn": null,
+    "stop": null,
+    "detail": null,
+    "labels": [],
+    "img": "img/traducir-correo/01.webp",
+    "w": 640,
+    "h": 444,
+    "marks": [
+     {
+      "x": 87.6,
+      "y": 20.3,
+      "w": 9.2,
+      "h": 4.8
+     }
+    ],
+    "doc": false
+   },
+   {
+    "text": "El asunto y el mensaje se traducen y quedan en la ventana. **Léelos y corrígelos antes de enviar**: el aviso amarillo (1) te lo recuerda. Si no te convence, **Volver al original** (2) recupera el español; también puedes elegir otro idioma y volver a traducir.",
+    "tip": null,
+    "warn": "La traducción la hace una IA: revisa sobre todo cifras, fechas, importes y nombres. Si la IA no responde, el texto no cambia y Odoo te avisa: escríbelo a mano o inténtalo de nuevo.",
+    "stop": null,
+    "detail": null,
+    "labels": [],
+    "img": "img/traducir-correo/02.webp",
+    "w": 640,
+    "h": 444,
+    "marks": [
+     {
+      "x": 1.5,
+      "y": 20.3,
+      "w": 97,
+      "h": 4.9
+     },
+     {
+      "x": 42.8,
+      "y": 42.3,
+      "w": 12,
+      "h": 4.2
+     }
+    ],
+    "doc": false
+   },
+   {
+    "text": "Al pulsar **Enviar** sale exactamente lo que hay en pantalla. En el **chatter** queda el correo enviado y, justo debajo, el bloque **Versión original en español** (1), para que cualquiera del equipo entienda lo que se mandó.",
+    "tip": "La nota con el original es interna: nunca se envía al restaurante ni a la agencia.",
+    "warn": null,
+    "stop": null,
+    "detail": null,
+    "labels": [],
+    "img": "img/traducir-correo/04.webp",
+    "w": 635,
+    "h": 645,
+    "marks": [],
+    "doc": false
+   },
+   {
+    "text": "Los **correos automáticos** (recordatorios, reclamaciones de factura, datos que faltan, pagos…) a un destinatario de otro idioma llegan a **Pendientes de aprobar** ya traducidos. Arriba ves el aviso amarillo (1) y, debajo del mensaje, el **original en español** (2). Revisa, corrige si hace falta y pulsa **Aprobar y enviar**.",
+    "tip": null,
+    "warn": "Un correo traducido **nunca sale solo**, ni aunque la plantilla esté en envío automático: siempre espera tu aprobación. Si la IA no pudo traducirlo, el correo está en español y lo dice en el chatter: tradúcelo o escríbelo a mano antes de aprobar.",
+    "stop": null,
+    "detail": null,
+    "labels": [],
+    "img": "img/traducir-correo/03.webp",
+    "w": 895,
+    "h": 635,
+    "marks": [
+     {
+      "x": 1.2,
+      "y": 23.5,
+      "w": 97,
+      "h": 4.4
+     },
+     {
+      "x": 1.2,
+      "y": 64,
+      "w": 97,
+      "h": 34
      }
     ],
     "doc": false
@@ -3711,7 +3830,7 @@
   "id": "cortafuegos",
   "steps": [
    {
-    "text": "Ve a **+ → Cortafuegos**. Cada línea es una comprobación: **antes de** qué paso (1), **qué se comprueba** (2) y qué pasa **si falta** (3): **Avisar y consultar** deja seguir tras avisar; **Impedir continuar** bloquea. Con el interruptor (4) se apaga.",
+    "text": "Ve a **Configuración → Cortafuegos**. Cada línea es una comprobación: **antes de** qué paso (1), **qué se comprueba** (2) y qué pasa **si falta** (3): **Avisar y consultar** deja seguir tras avisar; **Impedir continuar** bloquea. Con el interruptor (4) se apaga.",
     "tip": null,
     "warn": null,
     "stop": null,
@@ -3776,7 +3895,7 @@
   "id": "baremos",
   "steps": [
    {
-    "text": "Ve a **+ → Baremos de precio estimado**. Cada baremo da un **precio por persona** (1) según **tipo de servicio**, **público** y **día** (2). Si una petición no trae precio, se le pone el que encaja.",
+    "text": "Ve a **Configuración → Baremos de precio estimado**. Cada baremo da un **precio por persona** (1) según **tipo de servicio**, **público** y **día** (2). Si una petición no trae precio, se le pone el que encaja.",
     "tip": "Puedes poner una **Ciudad** para que un baremo solo valga allí. **Nuevo** para añadir otro.",
     "warn": null,
     "stop": null,
@@ -3826,7 +3945,7 @@
   "id": "actividad-ia",
   "steps": [
    {
-    "text": "Ve a **+ → Actividad IA → Registro**. Cada línea es una lectura de la IA: **qué tipo** (1), **de qué registro** (2) y su **estado** (3). **Corregido** = una persona cambió lo que propuso la IA; **Pendiente de revisar** = espera a alguien.",
+    "text": "Ve a **Configuración → Actividad IA → Registro**. Cada línea es una lectura de la IA: **qué tipo** (1), **de qué registro** (2) y su **estado** (3). **Corregido** = una persona cambió lo que propuso la IA; **Pendiente de revisar** = espera a alguien.",
     "tip": "En **Panel** tienes el resumen: cuántas lecturas, cuántas corregidas y por qué proveedor.",
     "warn": null,
     "stop": null,

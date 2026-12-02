@@ -1,6 +1,6 @@
 [
  {
-  "text": "Ve a **+ → Actividad IA → Registro**. Cada línea es una lectura de la IA: **qué tipo** (1), **de qué registro** (2) y su **estado** (3). **Corregido** = una persona cambió lo que propuso la IA; **Pendiente de revisar** = espera a alguien.",
+  "text": "Ve a **Configuración → Actividad IA → Registro**. Cada línea es una lectura de la IA: **qué tipo** (1), **de qué registro** (2) y su **estado** (3). **Corregido** = una persona cambió lo que propuso la IA; **Pendiente de revisar** = espera a alguien.",
   "tip": "En **Panel** tienes el resumen: cuántas lecturas, cuántas corregidas y por qué proveedor.",
   "warn": null,
   "stop": null,

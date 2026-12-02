@@ -1,6 +1,6 @@
 [
  {
-  "text": "Ve a **+ → Plantillas de correo**. Hay una por cada correo automático: a quién va (**Para**), su **Asunto** y si se envía solo (1).",
+  "text": "Ve a **Configuración → Plantillas de correo**. Hay una por cada correo automático: a quién va (**Para**), su **Asunto** y si se envía solo (1).",
   "tip": "Apagado = el correo espera en **Pendientes de aprobar** hasta que alguien lo manda. Es lo recomendable al principio.",
   "warn": null,
   "stop": null,
